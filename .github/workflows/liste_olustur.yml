@@ -1,0 +1,33 @@
+name: Manuel M3U Listesi Olustur
+
+on:
+  push:
+    paths:
+      - "sabit_kanallar.json"
+      - "olustur.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  olustur:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu Indir
+        uses: actions/checkout@v4
+
+      - name: Python Kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Canli TV Listesini Uret
+        run: python olustur.py
+
+      - name: Degisiklikleri Repoya Kaydet
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add canli_tv.m3u
+          git diff --quiet && git diff --staged --quiet || (git commit -m "canli_tv.m3u güncellendi" && git push)
