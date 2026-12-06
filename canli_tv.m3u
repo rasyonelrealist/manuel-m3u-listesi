@@ -1,7 +1,9 @@
 #EXTM3U
 #EXTINF:-1 group-title="Genel",CNN TÜRK
 https://ornek-link-1.m3u8
-#EXTINF:-1 group-title="Genel",Kanal 1
-https://ornek-link-1.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="Genel",KANAL 7
+https://kanal7.daioncdn.net/kanal7/kanal7_1080p.m3u8?&sid=8zagqdt267rv&app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="Genel",KANAL 7
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 group-title="Genel",Kanal 2
 https://ornek-link-2.m3u8
