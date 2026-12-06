@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="Genel",Kanal 1
+https://ornek-link-1.m3u8
+#EXTINF:-1 group-title="Genel",Kanal 2
+https://ornek-link-2.m3u8
