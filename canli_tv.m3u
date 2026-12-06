@@ -1,9 +1,15 @@
 #EXTM3U
-#EXTINF:-1 group-title="Genel",CNN TÜRK
-https://ornek-link-1.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="Genel",KANAL 7
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="Genel",CNN TÜRK
+https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_4_1000/playlist.m3u8?&live=true&app=com.cnnturk&st=MMEsgUI1J3K3cpApUlEGiA&e=1796603942
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="Genel",CNN TÜRK yedek
+http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="Genel",KANAL 7
 https://kanal7.daioncdn.net/kanal7/kanal7_1080p.m3u8?&sid=8zagqdt267rv&app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="Genel",KANAL 7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="Genel",KANAL 7yedek
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-#EXTINF:-1 group-title="Genel",Kanal 2
-https://ornek-link-2.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100
+https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="Genel",KANAL 7yedek
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100 YEDEK
+https://yayin2.canlitv.fun/live/tv100.stream/playlist.m3u8?hash=6eb6beb8f8783ea1607ba58bd02a5298
