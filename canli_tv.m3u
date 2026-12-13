@@ -9,14 +9,14 @@ https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 https://kanal7.daioncdn.net/kanal7/kanal7_1080p.m3u8?&sid=8zbavfd3he19&app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="Genel",KANAL 7 YEDEK2
 https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
-#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DYyDzGV/star22tv.png" group-title="Genel",STAR TV
+http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",STAR TV YEDEK1
 XX
-#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
-XX
-#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
-XX
-#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
-XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",ATV
+https://trkvz.daioncdn.net/atv/atv_1080p.m3u8?e=1797209832&st=wRbgwI711IHEcha4Q-gwaw&sid=8zyru9gfngqh&app=d1ce2d40-5256-4550-b02e-e73c185a314e&ce=3
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",ATV YEDEK1
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_480p.m3u8
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
 XX
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
@@ -37,9 +37,11 @@ XX
 XX
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100 YEDEK
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100 YEDEK1
 https://yayin2.canlitv.fun/live/tv100.stream/playlist.m3u8?hash=1224430576d53da4d60a0052fca6534a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100 YEDEK2
+https://tv.ensonhaber.com/tv100/tv100_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net//resize-width/400/content/E/aM/11889/Thumbnail.png" group-title="Genel",SHOW TV
 https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558
-#EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net//resize-width/400/content/E/aM/11889/Thumbnail.png" group-title="Genel",SHOW TV YEDEK
+#EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net//resize-width/400/content/E/aM/11889/Thumbnail.png" group-title="Genel",SHOW TV YEDEK2
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
