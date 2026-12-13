@@ -5,8 +5,36 @@ https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_4_1000/playlist.m3u8?&live=t
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="Genel",KANAL 7
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="Genel",KANAL 7 YEDEK
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="Genel",KANAL 7 YEDEK1
 https://kanal7.daioncdn.net/kanal7/kanal7_1080p.m3u8?&sid=8zbavfd3he19&app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="Genel",KANAL 7 YEDEK2
+https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+XX
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100 YEDEK
