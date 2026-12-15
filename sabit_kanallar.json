@@ -70,14 +70,14 @@
     "url": "https://trt.daioncdn.net/trt-1/master_1080p.m3u8?&sid=8zzebpp8xlpb&app=ed3904e8-737b-4a5e-856a-1b0d7a0a94e2&ce=2"
   },
   {
-    "isim": "XX",
-    "logo": "XX",
-    "url": "XX"
+    "isim": "TRT BELGESEL",
+    "logo": "https://i.ibb.co/JHH0xcX/tgrtbel22.png",
+    "url": "https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8"
   },
   {
-    "isim": "XX",
+    "isim": "TRT BELGESEL YEDEK1",
     "logo": "XX",
-    "url": "XX"
+    "url": ""
   },
   {
     "isim": "XX",
