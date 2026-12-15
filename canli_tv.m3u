@@ -31,10 +31,10 @@ https://trt.daioncdn.net/trt-1/master_1080p.m3u8?&sid=8zzebpp8xlpb&app=ed3904e8-
 https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",TRT BELGESEL YEDEK1
 http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
-#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
-XX
-#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
-XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",KANAL D
+https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",KANAL D YEDEK1
+https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?&sid=90797azb7m6w&app=da2109ea-5dfe-4107-89ab-23593336ed61&ce=3
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
 XX
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
