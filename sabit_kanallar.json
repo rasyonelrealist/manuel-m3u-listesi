@@ -71,13 +71,13 @@
   },
   {
     "isim": "TRT BELGESEL",
-    "logo": "https://i.ibb.co/JHH0xcX/tgrtbel22.png",
+    "logo": "https://i.ibb.co/N1h8m96/trtbelgesel.png",
     "url": "https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8"
   },
   {
-    "isim": "TRT BELGESEL YEDEK1",
-    "logo": "XX",
-    "url": "http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8"
+    "isim": "TGRT BELGESEL YEDEK1",
+    "logo": "https://i.ibb.co/JHH0xcX/tgrtbel22.png",
+    "url": ""
   },
   {
     "isim": "KANAL D",
