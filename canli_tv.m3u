@@ -34,7 +34,7 @@ https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",KANAL D YEDEK1
 https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?&sid=90797azb7m6w&app=da2109ea-5dfe-4107-89ab-23593336ed61&ce=3
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",NOW TV
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1797842299&st=KRO0fmC5x5iC0oyEwxPCLA
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/TGRT_HABER_logosu.png" group-title="Genel",TGRT HABER
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",TGRT HABER YEDEK1
