@@ -96,6 +96,11 @@
   },
   {
     "isim": "TV 100",
+    "logo": "https://i.ibb.co/gRR1zpm/ntv.png",
+    "url": "https://dogus.daioncdn.net/ntv/ntv_720p.m3u8"
+  },
+  {
+    "isim": "TV 100",
     "logo": "https://i.ibb.co/bLpTdYZ/tv100.png",
     "url": "https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8"
   },
