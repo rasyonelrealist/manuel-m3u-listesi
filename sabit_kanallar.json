@@ -61,12 +61,12 @@
   },
   {
     "isim": "KANAL D",
-    "logo": "XX",
+    "logo": "https://i.ibb.co/s9mVqWH/kanald.png",
     "url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8"
   },
   {
     "isim": "KANAL D YEDEK1",
-    "logo": "XX",
+    "logo": "https://i.ibb.co/s9mVqWH/kanald.png",
     "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web"
   },
   {
@@ -105,18 +105,18 @@
     "url": "https://yayin2.canlitv.fun/live/tv100.stream/playlist.m3u8?hash=1224430576d53da4d60a0052fca6534a"
   },
   {
-    "isim": "CNN TÜRK",
+    "isim": "CNN TURK",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png",
     "url": "http://85.117.61.84/cnnturk/index.m3u8"
   },
   {
-    "isim": "CNN TÜRK YEDEK1",
+    "isim": "CNN TURK YEDEK1",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png",
     "url": "https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_4_1000/playlist.m3u8?&live=true&app=com.cnnturk&st=Ka0A-oQCk82KLVP6eZA_wg&e=1798227444"
   },
   {
     "isim": "TGRT HABER",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/TGRT_HABER_logosu.png",
+    "logo": "https://i.ibb.co/vJJzR8G/tgrthab22.png",
     "url": "https://canli.tgrthaber.com/tgrt.m3u8"
   }
 ]
