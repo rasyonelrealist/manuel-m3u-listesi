@@ -30,6 +30,16 @@
     "url": "http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8"
   },
   {
+    "isim": "TV8",
+    "logo": "https://i.ibb.co/tXKXNDz/tv8.png",
+    "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788"
+  },
+  {
+    "isim": "TV8 YEDEK1",
+    "logo": "https://i.ibb.co/tXKXNDz/tv8.png",
+    "url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8"
+  },
+  {
     "isim": "ATV",
     "logo": "https://i.ibb.co/n1SCYqN/atv.png",
     "url": "https://trkvz.daioncdn.net/atv/atv_1080p.m3u8?e=1797209832&st=wRbgwI711IHEcha4Q-gwaw&sid=8zyru9gfngqh&app=d1ce2d40-5256-4550-b02e-e73c185a314e&ce=3"
