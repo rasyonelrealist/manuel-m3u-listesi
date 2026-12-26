@@ -27,10 +27,10 @@ https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?&sid=90797azb7m6w&app=da
 https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1797842299&st=KRO0fmC5x5iC0oyEwxPCLA
 #EXTINF:-1 tvg-logo="XX" group-title="Genel",NOW TV YEDEK1
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
-#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
+#EXTINF:-1 tvg-logo="XX" group-title="Genel",BEYAZ TV
 XX
-#EXTINF:-1 tvg-logo="XX" group-title="Genel",XX
-XX
+#EXTINF:-1 tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Genel",360 TV
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/N1h8m96/trtbelgesel.png" group-title="Genel",TRT BELGESEL
 https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Genel",TV 100
